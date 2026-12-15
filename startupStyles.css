@@ -1,0 +1,261 @@
+:root {
+    --soft-blue: #e3f2fd;
+    --calm-blue: #bbdefb;
+    --accent-blue: #2196f3;
+    --deep-blue: #1565c0;
+    --off-white: #f8fbff;
+    --text-main: #2c3e50;
+    --text-muted: #546e7a;
+    --white: #ffffff;
+    --transition: all 0.3s ease;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--off-white);
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+
+.site-header {
+    display: grid;
+    grid-template-columns: 1fr  1fr;
+    align-items: center;
+    padding: 20px 8%;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px); 
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    max-height: 50px;
+    justify-self: start;
+}
+
+.logo-text {
+    font-weight: 700;
+    font-size: 1.4rem;
+    color: var(--deep-blue);
+    letter-spacing: -0.5px;
+}
+
+.logo-icon {
+    width: 50px;  
+    height: 50px;
+    object-fit: cover;
+    flex-shrink: 0;
+    border-radius: 10px;
+}
+
+.nav-right {
+    display: flex;
+    gap: 2.5rem;
+    align-items: center;
+    justify-self: end;
+}
+
+.role-select {
+    border: 1px solid rgba(0,0,0,0.08);
+    border-radius: 10px;
+    padding: 0.45rem 0.65rem;
+    font-size: 0.9rem;
+    background: rgba(255,255,255,0.9);
+    color: var(--deep-blue);
+    cursor: pointer;
+}
+
+.role-select:focus {
+    outline: 2px solid rgba(59, 130, 246, 0.25);
+    outline-offset: 2px;
+}
+
+.header-tabs {
+    display: flex;
+    gap: 1.5rem;
+    justify-self: center;
+}
+
+.header-tab {
+    background: transparent;
+    border: none;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0.25rem 0.5rem;
+    transition: var(--transition);
+}
+
+.header-tab:hover {
+    color: var(--accent-blue);
+    transform: translateY(-1px);
+}
+
+.nav-item {
+    cursor: pointer;
+    font-weight: 500;
+    color: var(--text-muted);
+    transition: var(--transition);
+}
+
+.nav-item:hover {
+    color: var(--accent-blue);
+}
+
+
+.hero-section {
+    display: flex;
+    align-items: center;
+    padding: 100px 8%;
+    gap: 60px;
+    background: linear-gradient(180deg, var(--white) 0%, var(--soft-blue) 100%);
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    line-height: 1.2;
+    color: var(--deep-blue);
+    margin-bottom: 24px;
+    font-weight: 800;
+}
+
+.hero-body {
+    font-size: 1.25rem;
+    color: var(--text-muted);
+    margin-bottom: 40px;
+    max-width: 90%;
+}
+
+.hero-image-container {
+    flex: 1.2;
+    min-width: 300px;
+}
+
+.massive-img {
+    width: 100%;
+    height: auto; 
+    aspect-ratio: 7 / 5; 
+    object-fit: cover;
+    border-radius: 40px; 
+    box-shadow: 0 20px 40px rgba(33, 150, 243, 0.15);
+    transition: var(--transition);
+}
+
+.massive-img:hover {
+    transform: scale(1.02);
+}
+
+
+button {
+    font-family: inherit;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: var(--transition);
+    font-weight: 600;
+}
+
+.btn-signup-small {
+    background-color: var(--accent-blue);
+    color: var(--white);
+    padding: 10px 24px;
+}
+
+.btn-signup-large {
+    background-color: var(--deep-blue);
+    color: var(--white);
+    padding: 18px 36px;
+    font-size: 1.1rem;
+    box-shadow: 0 10px 20px rgba(21, 101, 192, 0.2);
+}
+
+button:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+    box-shadow: 0 15px 25px rgba(21, 101, 192, 0.3);
+}
+
+.benefits-footer {
+    padding: 80px 8%;
+    background-color: var(--white);
+}
+
+.benefits-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.benefit-card {
+    flex: 1;
+    padding: 40px;
+    background: var(--off-white);
+    border: 1px solid var(--calm-blue);
+    border-radius: 24px;
+    text-align: left;
+    transition: var(--transition);
+}
+
+.benefit-card:hover {
+    background: var(--white);
+    border-color: var(--accent-blue);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.05);
+}
+
+.benefit-card h3 {
+    color: var(--deep-blue);
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.benefit-card div {
+    color: var(--text-muted);
+    font-size: 1rem;
+}
+
+@media (max-width: 900px) {
+    .site-header {
+        padding: 15px 5%;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    .nav-right {
+        gap: 1.2rem; 
+    }
+    .nav-item {
+        font-size: 0.9rem;
+    }
+
+    .header-tabs {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.75rem 1.5rem;
+    }
+}
+
+.passthrough-toggle {
+    display: none;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    user-select: none;
+}
+
+.passthrough-toggle input {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--accent-blue);
+}

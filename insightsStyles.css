@@ -1,0 +1,160 @@
+.insights-section {
+    padding: 60px 10%; 
+    background-color: var(--off-white);
+    min-height: 100vh;
+}
+
+.insights-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.insights-title {
+    font-size: 2.5rem;
+    color: var(--deep-blue);
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.insights-subtitle {
+    font-family: 'Lora', serif;
+    font-size: 1.2rem;
+    color: var(--text-muted);
+    font-style: italic;
+}
+
+/* --- Cards --- */
+.insight-card {
+    background: var(--white);
+    border-radius: 24px;
+    padding: 35px;
+    border: 1px solid var(--calm-blue);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03); 
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 30px;
+    overflow: hidden; /* Keeps charts inside */
+}
+
+.insight-card h3 {
+    font-size: 1.25rem;
+    color: var(--deep-blue);
+    margin-bottom: 25px;
+    font-weight: 700;
+    border-bottom: 1px solid #f0f4f8;
+    padding-bottom: 15px;
+}
+
+/* Wrapper for Chart.js canvases */
+.canvas-container {
+    flex-grow: 1; 
+    position: relative;
+    width: 100%;
+    min-height: 0; /*fix for Flexbox overflow */
+    min-width: 0;
+}
+
+/* Height Definitions - Same as before */
+.main-graph-card {
+    height: 500px; 
+}
+
+.insights-bottom-row {
+    display: flex;
+    gap: 30px;
+    height: 400px; 
+}
+
+.stats-card, .pie-card {
+    flex: 1; 
+    height: 100%;
+}
+
+/* Stats List Styling */
+.stats-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+    flex-grow: 1;
+    overflow-y: auto; /* Scroll if too many items */
+}
+
+.stats-list li {
+    display: flex;
+    align-items: center;
+    font-size: 1.1rem;
+    color: var(--text-main);
+    padding: 10px 0;
+    border-bottom: 1px solid #f9f9f9;
+}
+
+.stats-list li:last-child {
+    border-bottom: none;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+.count {
+    margin-left: auto; 
+    font-weight: 700;
+    color: var(--deep-blue);
+}
+
+@media (max-width: 900px) {
+    .insights-section {
+        padding: 40px 5%;
+    }
+    
+    .insights-bottom-row {
+        flex-direction: column; 
+        height: auto;
+    }
+
+    .main-graph-card {
+        height: 400px;
+    }
+    
+    .stats-card, .pie-card {
+        height: 350px;
+    }
+
+    /* insightsstyles.css */
+
+/* Add this at the top */
+.insights-nav-row {
+    margin-bottom: 20px;
+}
+
+.btn-back {
+    background: transparent;
+    border: none;
+    color: var(--text-muted); 
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 30px;
+    border-radius: 12px;
+    transition: all 0.2s ease;
+    font-family: inherit; 
+}
+
+.btn-back:hover {
+    background-color: var(--white);
+    color: var(--accent-blue); 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transform: translateX(-3px); 
+}
+}
